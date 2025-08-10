@@ -37,3 +37,7 @@ Request inference
 
 ![post request](assets/choose_teeth.png)
 ![post request](assets/most_similar_crown.png)
+
+
+Here are all the results of .ipynb files, it can be viewed from this link. Download the HTML file and open it with chosen browser:
+https://drive.google.com/drive/folders/1KYy1JN0NvM1VAQLI2_TeBQcXdqP1Aj0Q
